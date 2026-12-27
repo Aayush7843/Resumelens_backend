@@ -1,0 +1,10 @@
+import { Request, Response } from "express";
+export declare function register(request: Request, response: Response): Promise<void>;
+export declare function verifyOtp(request: Request, response: Response): Promise<void>;
+export declare function resendOtp(request: Request, response: Response): Promise<void>;
+export declare function login(request: Request, response: Response): Promise<void>;
+export declare function logout(_request: Request, response: Response): Promise<void>;
+export declare function forgotPassword(request: Request, response: Response): Promise<void>;
+export declare function resetPassword(request: Request, response: Response): Promise<void>;
+export declare function me(request: Request, response: Response): Promise<void>;
+export declare function deleteAccount(request: Request, response: Response): Promise<void>;

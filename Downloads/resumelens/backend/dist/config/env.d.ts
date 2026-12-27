@@ -1,0 +1,21 @@
+export declare const env: {
+    FRONTEND_URLS: string[];
+    NODE_ENV: "test" | "development" | "production";
+    PORT: number;
+    MONGODB_URI: string;
+    JWT_SECRET: string;
+    JWT_EXPIRES_IN: string;
+    FRONTEND_URL: string;
+    AI_API_KEY: string | undefined;
+    AI_MODEL: string;
+    AI_BASE_URL: string;
+    SMTP_HOST: string;
+    SMTP_PORT: number;
+    SMTP_SECURE: boolean;
+    SMTP_USER: string | undefined;
+    SMTP_PASSWORD: string | undefined;
+    SMTP_FROM: string | undefined;
+    PASSWORD_RESET_URL: string;
+    MAX_UPLOAD_BYTES: number;
+    PUBLIC_SCAN_TTL_HOURS: number;
+};

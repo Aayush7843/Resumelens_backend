@@ -1,0 +1,24 @@
+import { Request, Response } from "express";
+import { authenticatedUserId } from "../middleware/auth.middleware";
+export declare function getProfile(request: Request, response: Response): Promise<void>;
+export declare function putProfile(request: Request, response: Response): Promise<void>;
+export declare function putPassword(request: Request, response: Response): Promise<void>;
+export declare function profileStats(request: Request, response: Response): Promise<void>;
+export declare function getProfileWithStats(userId: ReturnType<typeof authenticatedUserId>): Promise<{
+    totalResumes: number;
+    averageResumeScore: number;
+    latestAtsScore: number | null;
+    id: string;
+    fullName: string;
+    email: string;
+    phone: string;
+    location: string;
+    bio: string;
+    profileImage: string;
+    targetRole: string;
+    experienceLevel: import("../types/user.types").ExperienceLevel;
+    institutionOrCompany: string;
+    skills: string[];
+    createdAt: string;
+    updatedAt: string;
+}>;
